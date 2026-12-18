@@ -18,35 +18,35 @@ namespace GuessANumberR
         public GuessANumber()
         {
             InitializeComponent();
-            base.Text.Focus();
+            Text.Focus();
         }
 
-        private void btnClick_Click(object sender, EventArgs e)
+        private void btn1_Click(object sender, EventArgs e)
         {
-            int guess = int.Parse(base.Text.Text);
-            if (guess == rndNum)
-            {
-                MessageBox.Show("Correct");
-                rtxtLog.BackColor = Color.Green;
-                rndNum = rnd.Next(0, 10);
-            }
-            else if (guess < rndNum)
-            {
-                MessageBox.Show("the number is higher");
-                rtxtLog.BackColor = Color.Coral;
-                Guesses++;
-                rtxtLog.AppendText($"your guess is  {guess} \n");
-                Console.WriteLine();
-            }
-            else
-            {
-                MessageBox.Show("the number is lower");
-                rtxtLog.BackColor = Color.Coral;
-                Guesses++;
-                rtxtLog.AppendText($"your guess is  {guess} \n");
-            }
-            base.Text.Text = "";
-            base.Text.Focus();
+                int guess = int.Parse(Text.Text);
+                if (guess == rndNum)
+                {
+                    MessageBox.Show("Correct");
+                    rtxtLog.BackColor = Color.Green;
+                    rndNum = rnd.Next(0, 10);
+                }
+                else if (guess < rndNum)
+                {
+                    MessageBox.Show("the number is higher");
+                    rtxtLog.BackColor = Color.Coral;
+                    Guesses++;
+                    rtxtLog.AppendText($"your guess is  {guess} \n");
+                    Console.WriteLine();
+                }
+                else
+                {
+                    MessageBox.Show("the number is lower");
+                    rtxtLog.BackColor = Color.Coral;
+                    Guesses++;
+                    rtxtLog.AppendText($"your guess is  {guess} \n");
+                }
+                Text.Text = "";
+                Text.Focus();
         }
     }
 }

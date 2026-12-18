@@ -35,12 +35,11 @@
             // 
             // btn1
             // 
-            this.btn1.Location = new System.Drawing.Point(106, 174);
+            this.btn1.Location = new System.Drawing.Point(162, 316);
             this.btn1.Name = "btn1";
             this.btn1.Size = new System.Drawing.Size(75, 23);
-            this.btn1.TabIndex = 0;
-            this.btn1.Text = "check";
-            this.btn1.UseVisualStyleBackColor = true;
+            this.btn1.TabIndex = 3;
+            this.btn1.Click += new System.EventHandler(this.btn1_Click);
             // 
             // rtxtLog
             // 
@@ -66,7 +65,6 @@
             this.Controls.Add(this.rtxtLog);
             this.Controls.Add(this.btn1);
             this.Name = "GuessANumber";
-            this.Text = "Form1";
             this.ResumeLayout(false);
             this.PerformLayout();
 
